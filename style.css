@@ -1,0 +1,383 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline;
+    margin: 0px 5px;
+}
+
+nav ul li a{
+    font-size: 20px;
+    color: black;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+nav img{
+    width: 100px;
+    height: 100px;
+}
+
+nav .btn{
+    background-color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+}
+
+nav .btn:hover{
+    background-image: linear-gradient(to right ,black, darkgrey, white);
+}
+
+nav button{
+     background-color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: black;
+}
+
+nav button:hover{
+    background-image: linear-gradient(to left,black, darkgray, white);
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: whitesmoke;
+    width: 1000px;
+    margin: 0px 400px;
+    border-radius: 20px;
+}
+
+section{
+    background-image: linear-gradient(lightblue,skyblue);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:600px;
+    width: auto;
+}
+
+.header-img img{
+    width: 500px;
+    height: 500px;
+    margin-top: 30px;
+}
+
+.header-img img:hover{
+     box-shadow: 0px 2px 5px 0px blue;
+}
+
+header b{
+    color: white;
+    font-size: 30px;
+}
+
+header h1{
+    color: white;
+    margin: 10px 0px;
+    font-size: 50px;
+    width: 40%;
+}
+
+header p{
+    color: grey;
+    font-size: 20px;
+    width: 26%;
+}
+
+header button{
+      background-color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    margin: 10px 0px;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+main{
+    margin: 10px 0px;
+    background-color: whitesmoke;
+    width: auto;
+    height: auto;
+}
+
+.sect{
+    padding: 100px;
+}
+
+.sect h4{
+    color: orangered;
+    font-size: 15px;
+    text-align: center;
+}
+
+.sect h1{
+    font-size: 90px;
+    text-align: center;
+}
+
+main{
+     box-shadow: 0px 2px 5px 0px black;
+}
+
+.main-text {
+    display:flex;
+    gap: 20px;
+    margin: 0px 600px;
+}
+
+.main-text img{
+    height: 150px;
+    width: 150px;
+}
+
+aside h3{
+    color: red;
+    margin-left: 30px;
+}
+
+aside h1{
+    margin-left: 30px;
+}
+
+.aside-text{
+    background-color: whitesmoke;
+    width: 450px;
+}
+
+.aside-text:hover{
+    box-shadow: 0px 2px 5px 0px black;
+}
+
+.aside-text .srt{
+    width: 450px;
+    height: 300px;
+    margin-bottom: 30px;
+}
+
+.txf img{
+    width: 30px;
+    height: 30px;
+}
+
+.aside-text h4 {
+    color: red;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+.aside-text h2{
+    margin-left: 10px;
+}
+
+.txf{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.contain{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 20px;
+    background-color: white;
+    justify-content: space-around;
+    margin-left: 20px;
+}
+
+.art{
+    margin: 90px 0px;
+    color: white;
+    background-image: url(image/web33.dar.background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 900px;
+}
+
+.art h4{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.art h1 {
+    color: white;
+    font-size: 60px;
+    width: 30%;
+    text-align: center;
+    margin: 10px 700px;
+}
+
+.art h1 b{
+    color: red;
+}
+
+.art p {
+    /* margin:10px 600px; */
+    font-size: 20px;
+    /* width: 100%; */
+    text-align: center;
+}
+
+.art button{
+    color: white;
+    background-color: red;
+    padding: 20px 40px ;
+    margin: 20px 950px;
+}
+
+footer{
+    background-color: skyblue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.foot ul li{
+    list-style: none;
+}
+
+.foot ul li a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    margin: 10px 0px;
+}
+
+.foot ul li a:hover{
+    text-decoration: underline;
+}
+
+.footi ul li{
+    list-style: none;
+    display: inline;
+    margin: 10px 0px;
+}
+
+.footi ul li a{
+    margin: 0px 10px;
+}
+
+/*media qyery */
+@media screen and (max-width:850px){
+    nav{
+        flex-direction: column;
+        margin-left: 2.5px;
+        width: 100%;
+    }
+
+    nav ul li a{
+        display: none;
+    }
+
+    .nav-sect{
+        margin-top: -20px;
+    }
+
+    section{
+        height: 900px;
+    }
+
+    header{
+        flex-direction: column;
+    }
+
+    .head{
+        margin: 30px 20px;
+    }
+
+    .head h1{
+        width: 100%;
+    }
+
+    .head p{
+        width: 100%;
+    }
+
+    .header-img img{
+        width: 350px;
+        height: 400px;
+        margin-top: 30px;
+    }
+
+    main{
+        margin: 20px 0px;
+    }
+
+    .sect h4{
+        font-size:20px;
+    }
+
+    .sect h1{
+        width: 600%;
+        font-size: 40px;
+        margin-left: -450px;
+    }
+
+    .main-text{
+        margin-left: 20px;
+        gap: 10px;
+    }
+
+    .main-text img{
+        width: 80px;
+        height: 80px;
+    }
+
+    .contain{
+        grid-template-columns: 1fr;
+        margin: 10px 10px;
+    }
+
+    .aside-text{
+        width: 300px;
+    }
+
+    .aside-text .srt{
+        width: 300px;
+    }
+
+    .art h1{
+        text-align: center;
+        margin-left: 10px;
+        font-size: 40px;
+        width: 100%;
+    }
+
+    .art{
+        background-size: cover;
+        width: auto;
+        height: 250px;
+    }
+
+    .art button{
+        margin-left: 150px;
+        padding: 20px 60px;
+        display: none;
+    }
+
+    footer{
+        flex-direction: column;
+    }
+
+    .foot{
+        margin: 20px 0px;
+    }
+}
